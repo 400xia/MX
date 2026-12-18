@@ -1,0 +1,34 @@
+name: MX support
+description: Ask a general question or describe a problem using fictional data.
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This report will be public.** Never include private email, names, account IDs, sign-in links, screenshots, attachments, logs, tokens or passwords. For a vulnerability, use the private security form.
+        此处内容公开可见。请使用虚构示例，不要上传邮件、截图、日志或任何账号资料。
+  - type: input
+    id: module
+    attributes:
+      label: MX module
+      placeholder: Calendar
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: MX and macOS versions
+      description: Version numbers only. Omit computer names and serial numbers.
+  - type: textarea
+    id: details
+    attributes:
+      label: Question or steps to reproduce
+      description: Use invented examples and describe what you expected and what happened.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privacy
+      options:
+        - label: I have removed personal data and credentials from this public report.
+          required: true

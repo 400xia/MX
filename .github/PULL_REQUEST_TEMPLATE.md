@@ -1,0 +1,1 @@
+MX does not currently accept code or asset contributions. For general questions, use the support form with fictional data. For security reports, use the private reporting option in the Security tab. Never paste credentials, email content or other private information here.

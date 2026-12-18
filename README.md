@@ -1,0 +1,34 @@
+<p align="center"><img src="docs/mx.png" alt="" width="84" height="84"></p>
+<h1 align="center">MX</h1>
+<p align="center">An all-in-one workspace for Mac</p>
+<p align="center"><a href="https://mx.markxia.com/">Website</a> · <a href="PRIVACY.md">Privacy</a> · <a href="TERMS.md">Terms</a> · <a href="SECURITY.md">Security</a> · <a href="https://github.com/400xia/MX/issues">Support</a></p>
+
+MX brings twelve tools into one window. Open a message, turn a request into a task and check your calendar without switching apps. Press **⌘ K** to find a tool or **⌘ F** to search within a supported module.
+
+<p align="center"><img src="docs/modules.webp" alt="Quick Switch showing the twelve MX modules" width="480"></p>
+
+## What you can do
+
+- **Mail, Calendar, Tasks and Contacts** help you plan your day and follow up on conversations.
+- **Files, Notes, Voice Memos and Clipboard** keep documents, ideas and recent copies within reach.
+- **Clock, Weather and Calculator** handle everyday lookups. **Assistant** uses the on-device model on compatible Macs.
+
+## Connecting Gmail
+
+Open Mail and choose **Sign in with Google**. You can use the other tools without connecting Google. Some tools need their own macOS permissions.
+
+Mail requests one Gmail scope, `gmail.modify`. It lets you find messages, read attachments, save drafts, send replies, apply labels, archive conversations and move them to or from Trash. You can remove the mailbox from MX and [revoke Google access](https://myaccount.google.com/connections).
+
+## Support and reporting
+
+Use [Issues](https://github.com/400xia/MX/issues/new/choose) for general questions. Describe the problem with invented examples. Leave out email addresses, message text, screenshots, logs and account details. [Report security issues privately](SECURITY.md).
+
+## 关于 MX
+
+MX 是一款适用于 Mac 的一体化工作台，整合邮件、日历、任务、文件、联系人、备忘录、录音、时钟、天气、计算器、剪贴板和助手。按 **⌘ K** 切换工具。只有连接 Gmail 时才需要 Google 授权。
+
+本仓库提供产品介绍、官网页面、隐私政策、使用条款和反馈入口。应用源码与安装包不在此发布。提交公开反馈请使用虚构示例，勿附邮件、截图、日志或账号信息。
+
+## Rights
+
+Copyright © 2026 400xia. All rights reserved. This is the public documentation repository. MX application source code and binaries are private. No open-source license is granted. See the [rights notice](LICENSE), [terms](TERMS.md) and [third-party notices](NOTICE.md).

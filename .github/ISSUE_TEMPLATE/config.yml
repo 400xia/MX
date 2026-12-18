@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security issue privately
+    url: https://github.com/400xia/MX/security/advisories/new
+    about: Keep sensitive information out of public issues.
+  - name: Data use and account removal
+    url: https://mx.markxia.com/privacy
+    about: Learn how to clear local mail data and revoke Google access.
