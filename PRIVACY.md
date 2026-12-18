@@ -46,6 +46,10 @@ Some builds up to and including 0.11.10 offered DeepSeek for writing. Using that
 
 Blocked addresses are kept on your Mac. MX uses Gmail to move matching incoming messages to Spam. When you choose unsubscribe, the publisher can receive its subscription link token and the network address of your Mac. An email-based unsubscribe opens a draft for you to review. Attachment scans run locally with ClamAV. The background signature updater contacts the official ClamAV database service without uploading your files. In version 0.8 and later, new installations offer an optional background service for definition updates and scheduled mail after quitting. You can manage it in the app or in macOS Login Items.
 
+## Website edition and updates
+
+The website edition saves the accepted licence revision, content fingerprint and acceptance time on your Mac. MX does not upload this record. For update checks it requests a release list from mx.markxia.com over HTTPS. You can disable automatic checks in Settings → Updates. MX requests the archive only after you choose to install an update. Cloudflare processes ordinary request data such as the IP address, request time and file path. MX does not include mail, account details or a unique device identifier in these requests. Updates for this edition do not use iCloud Drive.
+
 ## Personal builds and updates
 
 Personal builds may check the configured iCloud Drive folder for signed app updates. Starting with MX 0.11.11, your sender image preferences stay on each Mac. The app no longer copies them to private source backups or installers. Earlier private distribution builds could include a hash of the mailbox and sender addresses and the image preference. Older backups and builds may retain those entries. The public documentation contains no mailbox preferences or app builds.

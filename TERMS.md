@@ -6,6 +6,10 @@ Effective December 17, 2026
 
 MX is an all-in-one workspace for macOS. If you receive an authorized copy of the app for personal use, you may run that copy on Macs you control. Connect only accounts you own or have permission to manage. Check recipients, attachments, generated text and scheduled actions before confirming them. Keep a separate backup of important data.
 
+## Website edition
+
+The website edition is licensed for personal, non-commercial use. Its [end user licence agreement](EULA.md) governs permission to install and run it. Rights protected by law and third-party licences still apply.
+
 ## Ownership and permissions
 
 Copyright © 2026 400xia. All rights reserved in original MX material. The app, its source code, artwork, icon and documentation are not offered under an open-source license. Public documentation does not grant permission to redistribute the app, modify or sell copies, or use its branding to suggest endorsement. Obtain written permission for uses outside these terms. Rights under applicable law, the [GitHub Terms of Service](https://docs.github.com/en/site-policy/github-terms/github-terms-of-service) and applicable third-party licenses remain in force.
