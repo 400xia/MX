@@ -34,9 +34,13 @@ Weather sends place searches and selected coordinates to Open-Meteo. Calculator 
 
 On compatible Macs, the Assistant uses Apple’s on-device model to work with the mail, calendars, reminders and contacts you have connected. Assistant conversation history is stored locally. Requested mailbox actions use the same connection to Gmail as Mail. The Assistant opens drafts for you to review and send.
 
-## Optional AI writing
+## Writing with Apple Intelligence
 
-Apple Intelligence runs on compatible Macs. In version 0.8 and later, new installations default to Apple Intelligence and ask for permission before sharing writing notes with DeepSeek. You can withdraw that permission in Protection & AI. When you choose Generate with DeepSeek, MX sends the notes you enter in the writing box directly to DeepSeek using your own API key. This can include personal information you paste. It fills an empty draft with a subject and body for you to review before sending. When replying with conversation context enabled, Apple Intelligence processes excerpts from up to five messages in that conversation on your Mac. MX also uses on-device processing to suggest a subject for a body you type. Conversation history, attachments and recipients are not supplied to DeepSeek. The DeepSeek key stays in the macOS Keychain. [DeepSeek privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html).
+Starting with MX 0.11.11, Mail uses only the on-device Apple Intelligence model for AI writing. Your notes and, if you enable conversation context, excerpts from up to five messages are processed on your Mac. MX can also suggest a subject locally. If the model is unavailable, you can write manually. There is no online AI fallback. Review the draft before sending. Gmail draft sync and message delivery still use Google.
+
+## Earlier versions
+
+Some builds up to and including 0.11.10 offered DeepSeek for writing. Using that option sent the notes you entered, including anything you pasted, directly to DeepSeek with your own API key. MX did not automatically include conversation history, attachments or recipients in those requests. On older builds with a sharing switch, you can turn it off in Protection & AI. Updating to 0.11.11 removes this option. MX leaves any existing key in macOS Keychain and no longer reads it. Updating does not revoke that key or delete data previously sent. See the [DeepSeek privacy policy](https://cdn.deepseek.com/policies/en-US/deepseek-privacy-policy.html).
 
 ## Sender controls and attachment checks
 
@@ -44,7 +48,7 @@ Blocked addresses are kept on your Mac. MX uses Gmail to move matching incoming 
 
 ## Personal builds and updates
 
-Personal builds may check for signed app updates using the configured iCloud Drive folder. On devices set up for private build distribution, sender image preferences can be included in private source backups and personal builds as a hash of the mailbox and sender addresses, together with the allow or block choice. Treat these hashes as private. The public documentation contains no mailbox preferences or app builds.
+Personal builds may check the configured iCloud Drive folder for signed app updates. Starting with MX 0.11.11, your sender image preferences stay on each Mac. The app no longer copies them to private source backups or installers. Earlier private distribution builds could include a hash of the mailbox and sender addresses and the image preference. Older backups and builds may retain those entries. The public documentation contains no mailbox preferences or app builds.
 
 ## Google API data
 
